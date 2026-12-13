@@ -26,3 +26,23 @@ title_include = ["product manager", "product lead", "head of product"]
 title_exclude = ["associate", "intern", "junior", "program manager", "marketing"]
 # Empty list = any location.
 locations = ["dublin", "london", "berlin", "munich", "amsterdam", "stockholm", "sydney", "melbourne", "emea", "hyderabad", "dubai"]
+
+[inbox]
+# Reads job-application emails to track outcomes and recalibrate scoring.
+# Leave accounts empty to switch this off. Mail is opened read-only.
+first_lookback_days = 180        # how far back the first run reads
+max_emails_per_run = 150         # cap on emails sent to Claude per account per run
+min_outcomes_to_calibrate = 3    # don't learn from fewer outcomes than this
+
+# One block per mailbox. The password is an app password stored in the macOS Keychain:
+#   security add-generic-password -s job-radar-imap-gmail -a you@gmail.com -w
+# [[inbox.accounts]]
+# name = "gmail"
+# host = "imap.gmail.com"
+# user = "you@gmail.com"
+# keychain_service = "job-radar-imap-gmail"
+# folders = ["INBOX"]
+
+[tailor]
+enabled = true
+verdicts = ["apply", "maybe"]    # which scored roles get a tailored CV
