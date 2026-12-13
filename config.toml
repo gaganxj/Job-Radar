@@ -25,4 +25,4 @@ board = "datadog"
 title_include = ["product manager", "product lead", "head of product"]
 title_exclude = ["associate", "intern", "junior", "program manager", "marketing"]
 # Empty list = any location.
-locations = ["dublin", "london", "berlin", "munich", "amsterdam", "stockholm", "sydney", "melbourne", "remote", "hyderabad", "dubai"]
+locations = ["dublin", "london", "berlin", "munich", "amsterdam", "stockholm", "sydney", "melbourne", "emea", "hyderabad", "dubai"]
