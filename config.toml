@@ -1,0 +1,28 @@
+# Companies to watch. `ats` is greenhouse, lever or ashby.
+# `board` is the slug in the company's public job-board URL, e.g.
+#   job-boards.greenhouse.io/stripe  -> board = "stripe"
+#   jobs.lever.co/acme               -> board = "acme"
+#   jobs.ashbyhq.com/acme            -> board = "acme"
+# Verify each slug on the company's own careers page before trusting it.
+
+[[companies]]
+name = "Stripe"
+ats = "greenhouse"
+board = "stripe"
+
+[[companies]]
+name = "Intercom"
+ats = "greenhouse"
+board = "intercom"
+
+[[companies]]
+name = "Datadog"
+ats = "greenhouse"
+board = "datadog"
+
+[filters]
+# Lowercase substrings. A title must contain at least one include and no excludes.
+title_include = ["product manager", "product lead", "head of product"]
+title_exclude = ["associate", "intern", "junior", "program manager", "marketing"]
+# Empty list = any location.
+locations = ["dublin", "london", "berlin", "munich", "amsterdam", "stockholm", "sydney", "melbourne", "remote", "hyderabad", "dubai"]

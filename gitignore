@@ -1,0 +1,6 @@
+.env
+cv.md
+data/
+digests/
+__pycache__/
+.venv/
